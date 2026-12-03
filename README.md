@@ -13,6 +13,12 @@ mouse, keyboard, apps, websites, brightness and screenshots. Powered by the Goog
 
 ## the images are only ai edited not generated!!
 
+## Don't know how to use github go to the websit 
+
+- https://wink-aroma-99147769.figma.site/#features
+
+- for more info and terms https://pollen-flare-19040650.figma.site
+
 ## Requirements
 - Windows 10/11 (uses Windows' built-in voice and microphone APIs)
 - Python 3.10+
@@ -179,7 +185,7 @@ intermediate, expert).
   it). File names are cleaned, folders can't be escaped, and program-type extensions like `.exe` or `.bat` are replaced.
 - Code, and any copied text, is sent to Gemini to answer you.
 
-## Settings (top of `gemini_assistant.py`)
+## Settings (top of `max.py`)
 - `WAKE_WORDS` - add your own wake words, lowercase.
 - **Microphone** - `MIC = "Conexant SmartAudio HD"` (top of `gemini_assistant.py`) picks a microphone by part of its name; if it is not found, Max falls back to the Windows default microphone. Use `MIC = None` to always use the default. All microphone names are saved in `microphones.txt` next to the program each time Max starts.
 - `LANGUAGE` - speech recognition language, e.g. `en-US`, `en-IN`.
